@@ -19,7 +19,7 @@
     <nav class="nav" aria-label="주 메뉴">
       <ul>
         <li><a href="index.html" aria-current="page">Home</a></li>
-        <li><a href="sds.html">SDS</a></li>
+        <li><a href="sds.html">SAMSUNG SDS</a></li>
         <li><a href="naver.html">NAVER</a></li>
       </ul>
     </nav>
@@ -27,53 +27,63 @@
       <header>
         <h1>JongHoo Hwang</h1>
         <p><em>Frontend Engineer</em>. 네이버에서 웹 프런트엔드를 개발하고 있어요. 서비스 화면에서 시작해 공통 SDK와 디자인 시스템, AI 기반 개발 도구까지 범위를 넓혀 왔어요.</p>
-        <p>이전에는 삼성SDS에서 디지털 물류 플랫폼 <a href="https://www.cello-square.com/kr-ko/index.do" target="_blank" rel="noopener">Cello Square</a>의 초창기 개발에 참여했어요.</p>
+        <p>현재는 네이버에서 쇼핑을 거쳐 통합검색 컨텐츠를 개발하고 있고, 이전에는 삼성SDS에서 디지털 물류 플랫폼 <a href="https://www.cello-square.com/kr-ko/index.do" target="_blank" rel="noopener">Cello Square</a>의 초창기 개발에 참여했어요.</p>
       </header>
 
-      <section class="columns">
-        <div>
-          <h2>경력</h2>
-          <p><a href="naver.html">NAVER</a> 2021.07 – 현재</p>
-          <p><a href="sds.html">삼성SDS</a> 2017.12 – 2021.06</p>
-        </div>
-        <div>
-          <h2>서비스</h2>
-          <p><a href="naver.html#search">네이버 통합검색 스포츠·엔터</a> 검색 컬렉션과 AI 개발 도구</p>
-          <p><a href="naver.html#shopping">쇼핑라이브·쇼핑</a> 판매자 도구와 공통 SDK</p>
-          <p><a href="naver.html#vintage-city">Vintage City</a> 빈티지 패션 C2C 마켓</p>
-          <p><a href="sds.html#cello-square">Cello Square</a> 디지털 물류 플랫폼</p>
-        </div>
-        <div>
-          <h2>자격</h2>
-          <p><a href="sds.html#agile">ICP-ATF</a> ICAgile 애자일 팀 퍼실리테이션</p>
-          <p><a href="sds.html#certificate">SW 검정 Professional</a> 삼성 사내 알고리즘 시험</p>
+      <section>
+        <h2>경력</h2>
+        <article class="card">
+          <div class="card-head">
+            <h3><img class="logo" src="logos/naver.png" alt="NAVER" width="103" height="20"></h3>
+            <span class="meta">2021.07 – 현재</span>
+          </div>
+          <ul>
+            <li>Vintage City, 쇼핑라이브, 네이버 통합검색의 서비스 화면 개발</li>
+            <li>SSR 웹과 인앱 메시지 공통 SDK 신규 구축</li>
+            <li>디자인 시스템 구조 설계와 공용 컴포넌트 개발</li>
+            <li>화면 검증, QA 수정, 디자인 동기화를 돕는 AI 도구와 자동화 개발</li>
+          </ul>
+          <p class="more"><a href="naver.html">NAVER 경력 자세히 보기</a></p>
+        </article>
+        <article class="card">
+          <div class="card-head">
+            <h3><picture><source srcset="logos/samsung-sds-white.svg" media="(prefers-color-scheme: dark)"><img class="logo" src="logos/samsung-sds.svg" alt="삼성SDS" width="130" height="20"></picture></h3>
+            <span class="meta">2017.12 – 2021.06</span>
+          </div>
+          <ul>
+            <li>Cello Square 초창기 개발팀에서 백엔드와 프런트엔드 개발</li>
+            <li>애자일 문화에 관심을 두고 팀 퍼실리테이션 자격 취득</li>
+          </ul>
+          <p class="more"><a href="sds.html">삼성SDS 경력 자세히 보기</a></p>
+        </article>
+      </section>
+
+      <section>
+        <h2>서비스</h2>
+        <div class="grid">
+          <a class="card" href="naver.html#search"><strong>네이버 통합검색 스포츠·엔터</strong><span>검색 컬렉션과 AI 개발 도구</span></a>
+          <a class="card" href="naver.html#shopping"><strong>쇼핑라이브·쇼핑</strong><span>판매자 도구와 공통 SDK</span></a>
+          <a class="card" href="naver.html#vintage-city"><strong>Vintage City</strong><span>빈티지 패션 C2C 마켓</span></a>
+          <a class="card" href="sds.html#cello-square"><strong>Cello Square</strong><span>디지털 물류 플랫폼</span></a>
         </div>
       </section>
 
       <section>
-        <h2>주요 역할</h2>
-        <h3>NAVER</h3>
-        <ul>
-          <li>Vintage City, 쇼핑라이브, 네이버 통합검색의 서비스 화면 개발</li>
-          <li>SSR 웹과 인앱 메시지 공통 SDK 신규 구축</li>
-          <li>디자인 시스템 구조 설계와 공용 컴포넌트 개발</li>
-          <li>화면 검증, QA 수정, 디자인 동기화를 돕는 AI 도구와 자동화 개발</li>
-        </ul>
-        <h3>삼성SDS</h3>
-        <ul>
-          <li>Cello Square 초창기 개발팀에서 백엔드와 프런트엔드 개발</li>
-          <li>애자일 문화에 관심을 두고 팀 퍼실리테이션 자격 취득</li>
-        </ul>
+        <h2>자격</h2>
+        <div class="grid">
+          <a class="card" href="sds.html#agile"><strong>ICP-ATF</strong><span>ICAgile 애자일 팀 퍼실리테이션</span></a>
+          <a class="card" href="sds.html#certificate"><strong>SW 검정 Professional</strong><span>삼성 사내 알고리즘 시험</span></a>
+        </div>
       </section>
 
       <section>
         <h2>기술 스택</h2>
-        <dl class="stack">
-          <div><dt>언어</dt><dd>TypeScript, JavaScript</dd></div>
-          <div><dt>프런트엔드</dt><dd>React, Next.js, Vue.js, Nuxt, TanStack Query, SCSS</dd></div>
-          <div><dt>백엔드</dt><dd>Node.js, Express, NestJS, Serverless Framework, MySQL</dd></div>
-          <div><dt>빌드·테스트</dt><dd>Vite, Turborepo, Vitest, Jest, Storybook, Playwright</dd></div>
-          <div><dt>AI·운영</dt><dd>Claude Code, Figma API, GitHub Actions, Docker</dd></div>
+        <dl class="stack card">
+          <div><dt>언어</dt><dd><ul class="tags"><li>TypeScript</li><li>JavaScript</li></ul></dd></div>
+          <div><dt>프런트엔드</dt><dd><ul class="tags"><li>React</li><li>Next.js</li><li>Vue.js</li><li>Nuxt</li><li>TanStack Query</li><li>SCSS</li></ul></dd></div>
+          <div><dt>백엔드</dt><dd><ul class="tags"><li>Node.js</li><li>Express</li><li>NestJS</li><li>Serverless Framework</li></ul></dd></div>
+          <div><dt>빌드·테스트</dt><dd><ul class="tags"><li>Vite</li><li>Turborepo</li><li>Vitest</li><li>Jest</li><li>Storybook</li><li>Playwright</li></ul></dd></div>
+          <div><dt>AI·운영</dt><dd><ul class="tags"><li>Claude Code</li><li>Figma API</li><li>GitHub Actions</li><li>Docker</li></ul></dd></div>
         </dl>
       </section>
 
