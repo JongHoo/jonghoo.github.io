@@ -47,4 +47,4 @@
 - **커뮤니티·회원:** 게시글·댓글·스냅 피드, 웹 로그인·회원가입, SNS 로그인
 - **공통 기반:** 이미지 뷰어, 다국어 라우팅, 에러 처리 공통화, 테스트 환경 구성
 
-**기술 스택:** JavaScript, Vue 2, Nuxt 2(SSR), Vuex, SCSS, Google Maps, Jest, Puppeteer, Docker, Helm, nginx, Sentry
+**기술 스택:** JavaScript, Vue 2, Nuxt 2(SSR), Vuex, SCSS, Google Maps, Jest, nginx, Sentry

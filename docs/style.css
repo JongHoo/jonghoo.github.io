@@ -173,6 +173,7 @@ section.card .stack { margin-top: 24px; padding-top: 24px; border-top: 1px solid
   section { margin-top: 48px; }
   section.card { margin-top: 16px; }
   .card { padding: 20px; }
+  .card-head { flex-direction: column; align-items: flex-start; }
   .grid { grid-template-columns: 1fr; gap: 12px; }
   .stack > div { grid-template-columns: 1fr; }
 }
